@@ -7,7 +7,7 @@ academic tasks and improve productivity.
 
 ## 🌐 Live Demo
 
-[Visit StudyTrack](YOUR_VERCEL_WEBSITE_URL)
+[Visit StudyTrack](https://student-task-manager-sigma-hazel.vercel.app/)
 
 ## ✨ Features
 
