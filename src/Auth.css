@@ -1,0 +1,737 @@
+/* =====================================
+   STUDYTRACK MODERN AUTHENTICATION
+===================================== */
+
+.st-auth-page,
+.st-auth-page * {
+  box-sizing: border-box;
+}
+
+.st-auth-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 28px;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      #ddd6fe,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      #fbcfe8,
+      transparent 35%
+    ),
+    #f5f3ff;
+
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #1e1b4b;
+}
+
+/* MAIN LAYOUT */
+
+.st-auth-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  width: 100%;
+  max-width: 1100px;
+  min-height: 680px;
+
+  padding: 12px;
+  gap: 12px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 32px;
+
+  box-shadow:
+    0 30px 80px rgba(76, 29, 149, 0.12);
+
+  animation: st-fade-in 0.6s ease;
+}
+
+/* =====================================
+   LEFT BRANDING PANEL
+===================================== */
+
+.st-brand-panel {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 36px;
+
+  background: linear-gradient(
+    145deg,
+    #312e81,
+    #6d28d9 60%,
+    #a78bfa
+  );
+
+  border-radius: 24px;
+  color: white;
+}
+
+.st-brand-panel::before,
+.st-brand-panel::after {
+  content: "";
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+
+  pointer-events: none;
+}
+
+.st-brand-panel::before {
+  top: -100px;
+  right: -100px;
+}
+
+.st-brand-panel::after {
+  bottom: -120px;
+  left: -100px;
+}
+
+/* BRAND LOGO */
+
+.st-brand {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.st-brand-logo {
+  width: 44px;
+  height: 44px;
+
+  padding: 3px;
+
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 13px;
+}
+
+/* FLOATING ILLUSTRATION */
+
+.st-illustration {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px 0 10px;
+}
+
+.st-illustration img {
+  display: block;
+
+  width: 100%;
+  max-width: 370px;
+
+  animation: st-float 5s ease-in-out infinite;
+}
+
+/* BRAND CONTENT */
+
+.st-brand-content {
+  position: relative;
+  z-index: 1;
+
+  margin-top: auto;
+}
+
+.st-brand-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #ddd6fe;
+}
+
+.st-brand-content h1 {
+  margin: 12px 0 18px;
+
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+
+  color: white;
+}
+
+.st-brand-content h1 span {
+  display: block;
+  color: #ddd6fe;
+}
+
+.st-brand-content p {
+  max-width: 350px;
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: #ede9fe;
+}
+
+.st-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-top: 22px;
+}
+
+.st-features span {
+  padding: 9px 13px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+
+  color: white;
+  font-size: 11px;
+}
+
+.st-brand-footer {
+  position: relative;
+  z-index: 1;
+
+  margin-top: 28px;
+
+  font-size: 11px;
+  color: #ddd6fe;
+}
+
+/* =====================================
+   RIGHT LOGIN PANEL
+===================================== */
+
+.st-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid white;
+  border-radius: 24px;
+}
+
+.st-form-card {
+  width: 100%;
+  max-width: 390px;
+}
+
+/* HEADER */
+
+.st-eyebrow {
+  color: #7c3aed;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.st-form-header h2 {
+  margin: 12px 0 8px;
+
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+
+  color: #1e1b4b;
+}
+
+.st-form-header p {
+  margin: 0 0 28px;
+
+  color: #716b85;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* LOGIN AND REGISTER TABS */
+
+.st-tabs {
+  display: flex;
+  gap: 5px;
+
+  padding: 5px;
+  margin-bottom: 26px;
+
+  background: #f1edfa;
+  border-radius: 13px;
+}
+
+.st-tabs button {
+  flex: 1;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: transparent;
+  color: #716b85;
+
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.st-tabs button.st-active {
+  background: white;
+  color: #7c3aed;
+
+  box-shadow:
+    0 3px 10px rgba(76, 29, 149, 0.08);
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.st-form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.st-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.st-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3f3958;
+}
+
+.st-input-box {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  width: 100%;
+  min-height: 54px;
+
+  padding: 0 15px;
+
+  background: #faf9ff;
+  border: 1.5px solid #e5e1ef;
+  border-radius: 13px;
+
+  transition: 0.25s ease;
+}
+
+.st-input-box:focus-within {
+  border-color: #8b5cf6;
+  background: white;
+
+  box-shadow:
+    0 0 0 4px rgba(139, 92, 246, 0.1);
+}
+
+/* INPUT ICONS */
+
+.st-input-box svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+
+  fill: none;
+  stroke: #8b85a3;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.st-input-box:focus-within svg {
+  stroke: #7c3aed;
+}
+
+/* INPUT */
+
+.st-input-box input {
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 15px 0;
+  margin: 0;
+
+  border: none;
+  outline: none;
+  box-shadow: none;
+
+  background: transparent;
+  color: #252044;
+
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.st-input-box input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.st-input-box input::placeholder {
+  color: #948da8;
+  font-size: 13px;
+}
+
+/* SHOW AND HIDE PASSWORD */
+
+.st-password-toggle {
+  padding: 8px 0;
+
+  border: none;
+  background: transparent;
+
+  font-size: 12px;
+  font-weight: 700;
+  color: #7c3aed;
+
+  cursor: pointer;
+}
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.st-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: 100%;
+
+  padding: 16px;
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 13px;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed,
+    #9333ea
+  );
+
+  color: white;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+
+  box-shadow:
+    0 10px 25px rgba(124, 58, 237, 0.25);
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.st-submit span {
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.st-submit:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 14px 30px rgba(124, 58, 237, 0.35);
+}
+
+.st-submit:hover span {
+  transform: translateX(4px);
+}
+
+.st-submit:active {
+  transform: scale(0.98);
+}
+
+.st-auth-page button:focus-visible {
+  outline: 3px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+/* REGISTER SWITCH */
+
+.st-switch {
+  margin: 25px 0 18px;
+
+  text-align: center;
+  color: #716b85;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.st-switch button {
+  margin-left: 6px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #7c3aed;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.st-switch button:hover {
+  text-decoration: underline;
+}
+
+/* ERROR AND SUCCESS MESSAGES */
+
+.st-error,
+.st-success {
+  padding: 12px 14px;
+
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.st-error {
+  color: #be123c;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+}
+
+.st-success {
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+/* LOCAL ACCOUNT NOTICE */
+
+.st-notice {
+  padding-top: 16px;
+
+  border-top: 1px solid #eeeaf6;
+
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.6;
+
+  color: #716b85;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes st-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes st-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .st-auth-page {
+    padding: 20px;
+  }
+
+  .st-brand-panel {
+    padding: 25px;
+  }
+
+  .st-form-panel {
+    padding: 25px;
+  }
+
+  .st-form-header h2 {
+    font-size: 28px;
+  }
+}
+
+/* =====================================
+   MOBILE AND IPHONE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+  .st-auth-page {
+    align-items: flex-start;
+
+    padding:
+      max(12px, env(safe-area-inset-top))
+      12px
+      max(12px, env(safe-area-inset-bottom));
+  }
+
+  .st-auth-layout {
+    grid-template-columns: 1fr;
+
+    max-width: 460px;
+    min-height: auto;
+
+    padding: 7px;
+    gap: 10px;
+
+    border-radius: 24px;
+  }
+
+  .st-brand-panel {
+    min-height: 170px;
+    padding: 20px;
+
+    border-radius: 18px;
+  }
+
+  .st-brand {
+    font-size: 21px;
+  }
+
+  .st-brand-logo {
+    width: 34px;
+    height: 34px;
+  }
+
+  .st-brand-content {
+    margin-top: 20px;
+    max-width: 70%;
+  }
+
+  .st-brand-content h1 {
+    font-size: 26px;
+    margin: 0;
+    letter-spacing: -0.8px;
+  }
+
+  .st-brand-tag,
+  .st-brand-content p,
+  .st-features,
+  .st-brand-footer {
+    display: none;
+  }
+
+  .st-illustration {
+    position: absolute;
+
+    right: 4px;
+    bottom: 4px;
+
+    width: 35%;
+    padding: 0;
+  }
+
+  .st-illustration img {
+    width: 100%;
+  }
+
+  .st-form-panel {
+    padding: 25px 19px;
+    border-radius: 18px;
+  }
+
+  .st-form-header h2 {
+    font-size: 27px;
+  }
+
+  .st-form-header p {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .st-tabs {
+    margin-bottom: 20px;
+  }
+
+  .st-form {
+    gap: 15px;
+  }
+
+  .st-input-box {
+    min-height: 50px;
+    padding: 0 12px;
+  }
+
+  .st-input-box input {
+    font-size: 16px;
+  }
+
+  .st-submit {
+    padding: 15px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .st-auth-page *,
+  .st-auth-page *::before,
+  .st-auth-page *::after {
+    animation: none;
+    transition: none;
+  }
+}

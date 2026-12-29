@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 440 340">
+
+  <defs>
+    <linearGradient id="purple" x2="1" y2="1">
+      <stop stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+
+    <linearGradient id="pink" x2="1" y2="1">
+      <stop stop-color="#fbcfe8"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <linearGradient id="blue" x2="1" y2="1">
+      <stop stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="12"
+        stdDeviation="12"
+        flood-color="#1e1b4b"
+        flood-opacity=".3"/>
+    </filter>
+  </defs>
+
+  <circle cx="220" cy="165" r="135"
+    fill="white" opacity=".06"/>
+
+  <circle cx="220" cy="165" r="105"
+    fill="white" opacity=".05"/>
+
+  <ellipse cx="220" cy="290" rx="150" ry="23"
+    fill="#1e1b4b" opacity=".25"/>
+
+  <g filter="url(#shadow)">
+
+    <!-- Bottom book -->
+    <path d="M65 235 L245 185 L370 230 L190 282 Z"
+      fill="url(#pink)"/>
+
+    <path d="M65 235 L190 282 L190 302 L65 255 Z"
+      fill="#be185d"/>
+
+    <path d="M190 282 L370 230 L370 250 L190 302 Z"
+      fill="#fce7f3"/>
+
+    <!-- Middle book -->
+    <path d="M45 190 L225 140 L350 185 L170 237 Z"
+      fill="url(#blue)"/>
+
+    <path d="M45 190 L170 237 L170 260 L45 213 Z"
+      fill="#4338ca"/>
+
+    <path d="M170 237 L350 185 L350 208 L170 260 Z"
+      fill="#eef2ff"/>
+
+    <!-- Top book -->
+    <path d="M85 150 L245 105 L340 143 L180 190 Z"
+      fill="url(#purple)"/>
+
+    <path d="M85 150 L180 190 L180 215 L85 175 Z"
+      fill="#5b21b6"/>
+
+    <path d="M180 190 L340 143 L340 168 L180 215 Z"
+      fill="#f5f3ff"/>
+
+    <!-- Clipboard -->
+    <g transform="translate(235 20) rotate(12)">
+
+      <rect width="105" height="145" rx="14"
+        fill="#ffffff"/>
+
+      <rect x="30" y="-7" width="45" height="20"
+        rx="7" fill="#c4b5fd"/>
+
+      <g fill="none" stroke="#8b5cf6"
+        stroke-width="5" stroke-linecap="round">
+
+        <path d="M17 39 l7 7 l11 -14"/>
+        <path d="M17 72 l7 7 l11 -14"/>
+        <path d="M17 105 l7 7 l11 -14"/>
+
+      </g>
+
+      <g fill="#ddd6fe">
+        <rect x="48" y="37" width="40" height="7" rx="3"/>
+        <rect x="48" y="70" width="40" height="7" rx="3"/>
+        <rect x="48" y="103" width="40" height="7" rx="3"/>
+      </g>
+
+    </g>
+
+    <!-- Floating graduation cap -->
+    <g transform="translate(55 42) rotate(-12)">
+      <path d="M0 30 L65 0 L130 30 L65 60 Z"
+        fill="#e0e7ff"/>
+
+      <path d="M25 43 V65 Q65 90 105 65 V43 L65 60 Z"
+        fill="#818cf8"/>
+
+      <path d="M130 30 V65"
+        stroke="#fde68a" stroke-width="4"/>
+
+      <circle cx="130" cy="69" r="6" fill="#fbbf24"/>
+    </g>
+
+  </g>
+
+  <!-- Decorative sparkles -->
+  <path d="M38 110 L44 125 L59 131 L44 137
+           L38 152 L32 137 L17 131 L32 125 Z"
+    fill="#fde68a"/>
+
+  <path d="M390 95 L396 110 L411 116 L396 122
+           L390 137 L384 122 L369 116 L384 110 Z"
+    fill="#f9a8d4"/>
+
+  <circle cx="380" cy="180" r="7" fill="#c4b5fd"/>
+  <circle cx="100" cy="25" r="5" fill="#fde68a"/>
+  <circle cx="35" cy="210" r="5" fill="#f9a8d4"/>
+
+</svg>
